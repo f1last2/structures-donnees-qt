@@ -43,7 +43,7 @@ Nombre de comparaisons par recherche, pour les lettres `MARINES` (67 mots trouv�
 | Hachage par première lettre | 1 | 475 | 207 | 2,6 % |
 | Hachage par somme | 1 | 297 | 161 | 2,0 % |
 
-**Conclusion :** trier la liste divise le travail par deux environ. Le hachage le divise par près de 40 à 50. La somme modulo 26 fait mieux que la première lettre sur cet exemple, car elle répartit mieux les mots entre les listes.
+**Conclusion :** par rapport à la liste simple, la liste triée demande environ 2 fois moins de comparaisons, le hachage par première lettre 38 fois moins et le hachage par somme 49 fois moins. La somme modulo 26 fait mieux que la première lettre sur cet exemple, car elle répartit mieux les mots entre les listes.
 
 ## Organisation du code
 
